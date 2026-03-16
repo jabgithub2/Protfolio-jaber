@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jaber Dan Maradi | Ingénieur Génie Civil & BIM</title>
+    <!-- Tailwind CSS pour des utilitaires rapides et un design moderne -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+        :root {
+            --primary-color: #1e293b;
+            --accent-color: #2563eb;
+            --bg-light: #f8fafc;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .gradient-header {
+            background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+        }
+
+        .skill-bar {
+            height: 8px;
+            background: #e2e8f0;
+            border-radius: 4px;
+            overflow: hidden;
+            margin-top: 8px;
+        }
+
+        .skill-progress {
+            height: 100%;
+            background: var(--accent-color);
+            border-radius: 4px;
+            transition: width 1s ease-in-out;
+        }
+
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+
+        .nav-link {
+            position: relative;
+            transition: color 0.3s;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -4px;
+            left: 0;
+            background-color: var(--accent-color);
+            transition: width 0.3s;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .btn-primary {
+            background: var(--accent-color);
+            transition: transform 0.2s, background 0.2s;
+        }
+
+        .btn-primary:hover {
+            background: #1d4ed8;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Header / Navigation -->
+    <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+            <span class="font-bold text-xl tracking-tight text-slate-800">JABER <span class="text-blue-600">DAN
+                    MARADI</span></span>
+            <div class="hidden md:flex space-x-8 font-medium text-sm uppercase tracking-wider">
+                <a href="#about" class="nav-link">À propos</a>
+                <a href="#experience" class="nav-link">Expérience</a>
+                <a href="#skills" class="nav-link">Compétences</a>
+                <a href="#portfolio" class="nav-link text-blue-600">Projets</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <a href="mailto:jaberdanmaradi62@gmail.com" class="md:hidden text-blue-600">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                    stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="gradient-header text-white py-20 px-4 text-center">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">Ingénieur Génie Civil & Expert BIM</h1>
+            <p class="text-xl md:text-2xl text-slate-300 font-light max-w-2xl mx-auto mb-10">
+                10 ans d'expertise dans la conception de structures complexes et la gestion de projets digitaux.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#portfolio"
+                    class="btn-primary text-white px-8 py-3 rounded-full font-semibold shadow-lg">Découvrir mes
+                    projets</a>
+                <a href="#contact"
+                    class="bg-transparent border-2 border-white/30 hover:border-white text-white px-8 py-3 rounded-full font-semibold transition-all">Me
+                    contacter</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-4 bg-white">
+        <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-3xl font-bold mb-6 text-slate-800">Profil Professionnel</h2>
+                <div class="w-16 h-1 bg-blue-600 mb-6"></div>
+                <p class="text-slate-600 leading-relaxed mb-6">
+                    Ingénieur diplômé CTI, je maîtrise l'écosystème <span class="font-semibold">Autodesk (Revit,
+                        AutoCAD, Advance Steel)</span>. Mon parcours m'a permis de piloter des projets d'envergure, de
+                    la modélisation LOD 400 jusqu'au suivi de chantier.
+                </p>
+                <p class="text-slate-600 leading-relaxed">
+                    Spécialisé dans le <span class="font-semibold text-blue-600">Béton Armé</span> et la <span
+                        class="font-semibold text-blue-600">Charpente Métallique</span>, je transforme des visions
+                    architecturales en réalités structurelles durables et optimisées.
+                </p>
+            </div>
+            <div class="grid grid-cols-2 gap-4">
+                <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100 text-center">
+                    <div class="text-4xl font-bold text-blue-600 mb-2">10+</div>
+                    <div class="text-sm text-slate-500 uppercase tracking-widest font-bold">Années d'exp</div>
+                </div>
+                <div class="p-6 bg-slate-50 rounded-2xl border border-slate-100 text-center">
+                    <div class="text-4xl font-bold text-blue-600 mb-2">50+</div>
+                    <div class="text-sm text-slate-500 uppercase tracking-widest font-bold">Projets Livrés</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20 px-4 bg-slate-50">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 text-center text-slate-800">Parcours Expert</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Exp 1 -->
+                <div class="bg-white p-8 rounded-2xl border border-slate-200 card-hover">
+                    <span
+                        class="inline-block px-3 py-1 bg-blue-100 text-blue-700 text-xs font-bold rounded-full mb-4 uppercase">2024
+                        - Présent</span>
+                    <h3 class="text-xl font-bold mb-1 text-slate-800">Consultant BIM / Freelance</h3>
+                    <p class="text-blue-600 font-medium mb-4">France / International</p>
+                    <ul class="space-y-3 text-sm text-slate-600">
+                        <li class="flex items-start"><span class="text-blue-500 mr-2">▹</span> Modélisation structurelle
+                            & plans d'exécution.</li>
+                        <li class="flex items-start"><span class="text-blue-500 mr-2">▹</span> Collaboration technique
+                            avec des grands comptes (Enedis).</li>
+                        <li class="flex items-start"><span class="text-blue-500 mr-2">▹</span> Études Eurocodes (Béton &
+                            Métal).</li>
+                    </ul>
+                </div>
+                <!-- Exp 2 -->
+                <div class="bg-white p-8 rounded-2xl border border-slate-200 card-hover">
+                    <span
+                        class="inline-block px-3 py-1 bg-blue-100 text-blue-700 text-xs font-bold rounded-full mb-4 uppercase">2017
+                        - 2024</span>
+                    <h3 class="text-xl font-bold mb-1 text-slate-800">Ingénieur / Projeteur BIM</h3>
+                    <p class="text-blue-600 font-medium mb-4">Univers Consult</p>
+                    <ul class="space-y-3 text-sm text-slate-600">
+                        <li class="flex items-start"><span class="text-blue-500 mr-2">▹</span> Pilotage BIM pour projets
+                            résidentiels de grande taille.</li>
+                        <li class="flex items-start"><span class="text-blue-500 mr-2">▹</span> Contrôle de conformité
+                            sur chantiers de 2ha.</li>
+                        <li class="flex items-start"><span class="text-blue-500 mr-2">▹</span> Direction technique &
+                            coordination d'équipe.</li>
+                    </ul>
+                </div>
+                <!-- Exp 3 -->
+                <div class="bg-white p-8 rounded-2xl border border-slate-200 card-hover">
+                    <span
+                        class="inline-block px-3 py-1 bg-blue-100 text-blue-700 text-xs font-bold rounded-full mb-4 uppercase">2016
+                        - 2017</span>
+                    <h3 class="text-xl font-bold mb-1 text-slate-800">Projeteur / Contrôleur</h3>
+                    <p class="text-blue-600 font-medium mb-4">ASECNA</p>
+                    <ul class="space-y-3 text-sm text-slate-600">
+                        <li class="flex items-start"><span class="text-blue-500 mr-2">▹</span> Conception d'ateliers de
+                            maintenance (Charpente Métallique).</li>
+                        <li class="flex items-start"><span class="text-blue-500 mr-2">▹</span> Validation technique du
+                            ferraillage & coffrage.</li>
+                        <li class="flex items-start"><span class="text-blue-500 mr-2">▹</span> Rédaction des pièces
+                            techniques (CCTP).</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 px-4 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-16">
+                <div>
+                    <h2 class="text-3xl font-bold mb-8 text-slate-800">Logiciels & Tech</h2>
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between text-sm font-bold uppercase text-slate-500">
+                                <span>Revit Architecture / Structure</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-sm font-bold uppercase text-slate-500">
+                                <span>AutoCAD</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-sm font-bold uppercase text-slate-500">
+                                <span>Twinmotion (Rendu 3D)</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-sm font-bold uppercase text-slate-500">
+                                <span>Advance Steel / Graitec</span>
+                                <span>65%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 65%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h2 class="text-3xl font-bold mb-8 text-slate-800">Savoir-faire Métier</h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="p-4 rounded-lg border-l-4 border-blue-600 bg-slate-50">
+                            <h4 class="font-bold text-slate-800 mb-1 italic">BIM Workflow</h4>
+                            <p class="text-sm text-slate-600">Management de maquette numérique de LOD 100 à 400.</p>
+                        </div>
+                        <div class="p-4 rounded-lg border-l-4 border-blue-600 bg-slate-50">
+                            <h4 class="font-bold text-slate-800 mb-1 italic">Calcul Structure</h4>
+                            <p class="text-sm text-slate-600">Dimensionnement Béton Armé et constructions métalliques.
+                            </p>
+                        </div>
+                        <div class="p-4 rounded-lg border-l-4 border-blue-600 bg-slate-50">
+                            <h4 class="font-bold text-slate-800 mb-1 italic">Coordination</h4>
+                            <p class="text-sm text-slate-600">Synthèse technique et pilotage des corps d'état.</p>
+                        </div>
+                        <div class="p-4 rounded-lg border-l-4 border-blue-600 bg-slate-50">
+                            <h4 class="font-bold text-slate-800 mb-1 italic">Visualisation</h4>
+                            <p class="text-sm text-slate-600">Production de rendus photoréalistes & animations 3D.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 px-4 bg-slate-900 text-white text-center">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold mb-4 uppercase tracking-wider">Réalisations & Portfolio</h2>
+            <p class="text-slate-400 mb-12">Accédez à mes books techniques et visuels sur Canva.</p>
+            <div class="flex flex-col md:flex-row justify-center gap-6">
+                <a href="https://portfoliojaber.my.canva.site/" target="_blank"
+                    class="flex-1 group bg-white/5 hover:bg-white/10 p-10 rounded-3xl border border-white/10 transition-all text-left">
+                    <div class="text-blue-400 mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">Portfolio Technique</h3>
+                    <p class="text-slate-400 text-sm mb-6">Plans d'exécution, détails structurels et méthodologie BIM.
+                    </p>
+                    <span
+                        class="text-blue-400 font-semibold group-hover:translate-x-2 inline-block transition-transform">Consulter
+                        →</span>
+                </a>
+                <a href="https://www.canva.com/design/DAG-kleeElE/DdIz2ZdEWEmuQVwHctIDMw/edit" target="_blank"
+                    class="flex-1 group bg-white/5 hover:bg-white/10 p-10 rounded-3xl border border-white/10 transition-all text-left">
+                    <div class="text-blue-400 mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">Rendus 3D & Vidéos</h3>
+                    <p class="text-slate-400 text-sm mb-6">Visualisations photoréalistes Twinmotion et vidéos de
+                        projets.</p>
+                    <span
+                        class="text-blue-400 font-semibold group-hover:translate-x-2 inline-block transition-transform">Consulter
+                        →</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <footer id="contact" class="bg-white py-20 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-8 text-slate-800">Prêt à collaborer ?</h2>
+            <div class="space-y-4 mb-12">
+                <p class="flex items-center justify-center text-lg text-slate-600">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-3 text-blue-600" fill="none"
+                        viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                    </svg>
+                    +33 758 24 11 36
+                </p>
+                <p class="flex items-center justify-center text-lg text-slate-600">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-3 text-blue-600" fill="none"
+                        viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                    </svg>
+                    jaberdanmaradi62@gmail.com
+                </p>
+                <p class="flex items-center justify-center text-slate-500 italic">
+                    Basé en France • Mobile à l'international
+                </p>
+            </div>
+            <div class="border-t border-slate-100 pt-8 mt-8">
+                <p class="text-slate-400 text-sm">
+                    &copy; 2026 Jaber Dan Maradi. Ingénieur Génie Civil & BIM Specialist.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
